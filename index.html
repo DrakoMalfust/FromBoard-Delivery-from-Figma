@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header d-flex c-aling">
+      <div class="header_top ">
+        <div class="Logo d-flex c-aling f-shrink">
+          <img src="assets/icons/Vector.svg" alt="Logo" width="50px" height="74px" />
+          <h1 class="Site-name">FromBoard Delivery</h1>
+        </div>
+        <div class="header-info d-flex c-aling">
+          <div class="prices base-regular">
+            <p>Доставляем товары из заграницы в Россию</p>
+            <p>Стоимость от 550 рублей за заказ</p>
+            <p>1 $ = 93 ₽ | 1 € = 99 ₽ | 1 ¥ = 13 ₽</p>
+          </div>
+          <div class="contacts">
+            <h2 class="xl3-black">+7 (800) 123 45-67</h2>
+            <p class="xl-light russian-call">Звонки по России бесплатны</p>
+            <input id="burger-menu" type="checkbox" class="burger-menu">
+            <label for="burger-menu" class="burger-menu-label">
+              <span burger-menu-part="1"></span>
+              <span burger-menu-part="2"></span>
+              <span burger-menu-part="3"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="header-bottom d-flex c-aling column-gap-24px">
+        <nav class="header-nav">
+          <ul class="header-list d-flex column-gap-24px base-bold">
+            <li class="header-list-item"><a href="#">Калькулятор</a></li>
+            <li class="header-list-item"><a href="#">О нас</a></li>
+            <li class="header-list-item"><a href="#">Гарантии</a></li>
+            <li class="header-list-item"><a href="#">Отзывы</a></li>
+          </ul>
+        </nav>
+        <button class="button">Оставить заявку</button>
+      </div>
+      <div class="prices-bottom base-regular  d-none">
+        <p>Доставляем товары из заграницы в Россию</p>
+        <p>Стоимость от 550 рублей за заказ</p>
+        <p>1 $ = 93 ₽ | 1 € = 99 ₽ | 1 ¥ = 13 ₽</p>
+      </div>
+    </header>
+    <main class="main">
+      <section class="Hero-section d-flex w-flex">
+        <div class="Hero-left d-flex w-flex">
+          <div class="heri-left_info d-flex f-column">
+            <h2 class="xl4-black">
+              Без проблемная доставка купленных вещей из США, Европы и Азии
+              в Россию
+            </h2>
+            <p class="xl-regular">
+              Сэкономьте на покупках и наслаждайтесь мировыми брендами —
+              наш сервис позволяет вам легко и удобно заказывать товары
+              со всего мира и получать их в России
+            </p>
+          </div>
+          <div class="heri-left_image">
+            <img class="image" src="assets/images/Rectangle 2.jpg" alt="" />
+          </div>
+        </div>
+        <div class="Hero-right d-flex f-column c-aling ">
+          <div class="delivery-calculator_info d-flex f-column c-aling ">
+            <h2>Калькулятор доставки</h2>
+            <p>
+              Посчитайте, сколько будет стоить перевозка покупки из зарубежа
+            </p>
+          </div>
+          <form class="delivery-calculator_inputs d-flex w-flex column-gap-24px row-gap-24px">
+            <input placeholder="Имя" name="Name" type="text" />
+            <input placeholder="Почта" name="Email" type="email" />
+            <input placeholder="Телефон" name="Phone number" type="tel" />
+            <input placeholder="Общая площадь, м²" name="S" type="text" />
+            <input placeholder="Вес, кг" name="Wight" type="" />
+            <input placeholder="Страна покупки" name="Country buying" type="text" />
+            <input placeholder="Город покупки" name="City buying" type="text" />
+            <input placeholder="Область доставки" name="City delivery" type="text" />
+            <input placeholder="Город доставки" name="Town delivery" type="text" />
+          </form>
+          <button type="submit" class="button">
+            Заказать расчёт
+          </button>
+        </div>
+      </section>
+      <section class="benefits d-flex c-aling f-column row-gap-24px">
+        <h2 class="xl3-black">Наши преимущества</h2>
+        <div class="benefits-grid row-gap-24px column-gap-24px">
+          <div class="benefits-grid_card">
+            <img src="assets/icons/Board.svg" alt="#" />
+            <div class="benefits-grid_card_info">
+              <h2>Растоможка груза</h2>
+              <p>
+                Мы берём на себя все формальности и бумажную волокиту,
+                связанную с растаможкой груза
+              </p>
+            </div>
+          </div>
+          <div class="benefits-grid_card">
+            <img src="assets/icons/Package.svg" alt="#" />
+            <div class="benefits-grid_card_info">
+              <h2>Растоможка груза</h2>
+              <p>
+                Все товары упаковываются нашими специалистами с особым
+                вниманием к деталям, гарантируя, что они дойдут в безопасности
+                и в отличном состоянии
+              </p>
+            </div>
+          </div>
+          <div class="benefits-grid_card">
+            <img src="assets/icons/Delivery.svg" alt="#" />
+            <div class="benefits-grid_card_info">
+              <h2>Растоможка груза</h2>
+              <p>
+                Мы предлагаем быструю и выгодную доставку, чтобы вы могли
+                насладиться покупками как можно скорее.
+              </p>
+            </div>
+          </div>
+          <div class="benefits-grid_card">
+            <img src="assets/icons/best support.svg" alt="#" />
+            <div class="benefits-grid_card_info">
+              <h2>Растоможка груза</h2>
+              <p>
+                Стремимся сделать процесс доставки максимально удобным для
+                вас, чтобы опыт остался приятным и беззаботным
+              </p>
+            </div>
+          </div>
+          <div class="benefits-grid_card">
+            <img src="assets/icons/clear info.svg" alt="#" />
+            <div class="benefits-grid_card_info">
+              <h2>Растоможка груза</h2>
+              <p>
+                Мы предоставляем полный контроль над каждым этапом доставки,
+                от момента заказа до момента прибытия заказа
+              </p>
+            </div>
+          </div>
+          <div class="benefits-grid_card">
+            <img src="assets/icons/garantee.svg" alt="#" />
+            <div class="benefits-grid_card_info">
+              <h2>Растоможка груза</h2>
+              <p>
+                Наше страхование обеспечивает полную защиту и покрытие почти
+                все неприятные и неожиданные ситуации
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="Garanty d-flex f-column row-gap-24px c-aling">
+        <div class="Guranty_info d-flex f-column">
+          <h2 class="xl3-black">Гарантии качества</h2>
+          <p class="base-regular">
+            Наши гарантии качества включают в себя полный спектр документов,
+            необходимых для ввоза и вывоза товаров, а также для успешного
+            бизнеса на мировом рынке. Мы предоставляем вам надёжность
+            и уверенность
+          </p>
+        </div>
+        <div class="Garanty_grid column-gap-24px row-gap-24px">
+          <div class="Garanty_grid_card">
+            <img width="366px" height="375px" src="assets/images/Rectangle 3.png" alt="#" />
+            <h2>Свидетельство о регистрации в РФ</h2>
+          </div>
+          <div class="Garanty_grid_card">
+            <img width="366px" height="375px" src="assets/images/Rectangle 32.png" alt="#" />
+            <h2>Свидетельство о регистрации в CША</h2>
+          </div>
+          <div class="Garanty_grid_card">
+            <img width="366px" height="375px" src="assets/images/Rectangle 3-1.png" alt="#" />
+            <h2>Свидетельство о регистрации в Китае</h2>
+          </div>
+          <div class="Garanty_grid_card">
+            <img width="366px" height="375px" src="assets/images/Rectangle 3-2.png" alt="#" />
+            <h2>Свидетельство о регистрации в Великобритнии</h2>
+          </div>
+        </div>
+        <button class="button">Показать больше документов</button>
+      </section>
+      <section class="reviews d-flex f-column">
+        <h2 class="xl3-black">Отзывы</h2>
+        <div class="carusel d-flex column-gap-24px">
+          <div class="carusel_card d-flex f-column">
+            <p>
+              Я заказала последний iPhone из США через ваш сервис, и доставка
+              прошла быстро и без каких‑либо проблем. Гарантии качества
+              и надёжная упаковка сделали мой опыт покупки невероятно
+              позитивным
+            </p>
+            <p>Анна</p>
+          </div>
+          <div class="carusel_card d-flex f-column">
+            <p>
+              Я уже несколько лет заказываю дизайнерскую одежду из Франции
+              через ваш сервис, и он никогда меня не подводил. Важно иметь
+              надёжную компанию, которая позаботится о вашем заказе
+              и предоставит все необходимые документы для ввоза в Россию
+            </p>
+            <p>Алексей</p>
+          </div>
+          <div class="carusel_card d-flex f-column">
+            <p>
+              Я уже несколько лет заказываю дизайнерскую одежду из Франции
+              через ваш сервис, и он никогда меня не подводил. Важно иметь
+              надежную компанию, которая позаботится о вашем заказе и
+              предоставит все необходимые документы для ввоза в Россию
+            </p>
+            <p>Ольга</p>
+          </div>
+          <div class="carusel_card d-flex f-column">
+            <p>
+              Заказал шикарные часы из Швейцарии, и доставка была невероятно
+              быстрой. Ваш сервис делает интернет-шоппинг более доступным и
+              удобным
+            </p>
+            <p>Игорь</p>
+          </div>
+          <div class="carusel_card d-flex f-column">
+            <p>
+              Купил носки прислали Тапки, Доставка топ мне понравилось!
+            </p>
+            <p>Жека</p>
+          </div>
+        </div>
+      </section>
+      <section class="Contact-form d-flex f-column c-aling">
+        <h2 class="3xl-black">Остались вопросы?</h2>
+        <form class="Contact-form_qustion-form d-flex w-flex row-gap-24px column-gap-24px c-aling">
+          <input placeholder="Имя" name="Name" type="text">
+          <input placeholder="Почта" name="Email" type="text">
+          <input placeholder="Телефон" name="tel" type="text">
+          <input placeholder="Тема вопроса" name="question" type="text">
+          <textarea placeholder="Сообщение..." name="wishes" id=""></textarea>
+          <button class="f-grow-1" type="submit">Оставить заявку</button>
+        </form>
+      </section>
+    </main>
+    <footer class="footer d-flex f-column row-gap-24px  ">
+      <nav class="footer-nav_hidden">
+        <ul class="footer-list d-flex column-gap-24px base-bold">
+          <li class="footer-list-item"><a href="#">Калькулятор</a></li>
+          <li class="footer-list-item"><a href="#">О нас</a></li>
+          <li class="footer-list-item"><a href="#">Гарантии</a></li>
+          <li class="footer-list-item"><a href="#">Отзывы</a></li>
+        </ul>
+      </nav>
+      <div class="footer_top c-aling">
+        <div class="footer_our-rights d-flex f-column">
+          <div class="Logo footer-logo d-flex c-aling f-shrink">
+            <img src="assets/icons/Vector.svg" alt="Logo" width="50px" height="74px" />
+            <h1 class="Site-name">FromBoard Delivery</h1>
+          </div>
+          <p class="xs-regular">2025 © Все права защищены, украдешь приедет Арам и покарает</p>
+        </div>
+        <nav class="footer-nav">
+          <ul class="footer-list d-flex column-gap-24px base-bold">
+            <li class="footer-list-item"><a href="#">Калькулятор</a></li>
+            <li class="footer-list-item"><a href="#">О нас</a></li>
+            <li class="footer-list-item"><a href="#">Гарантии</a></li>
+            <li class="footer-list-item"><a href="#">Отзывы</a></li>
+          </ul>
+        </nav>
+        <div class="contacts contacts-footer d-flex f-column ">
+          <h2 class="xl3-black">+7 (800) 123 45-67</h2>
+          <p class="xl-light">Звонки по России платны 100р секунда</p>
+        </div>
+      </div>
+      <div class="footer_bottom d-flex w-flex column-gap-24px row-gap-24px">
+        <p class="xs-light">НЕ ЯВЛЯЕТСЯ ПУБЛИЧНОЙ ОФЕРТОЙ. Просим обратить внимание на то, что цены носят информационный
+          и ознакомительный характер, а значит ни в какой мере не являются публичной офертой, которая определена
+          в ст. 437 ГК РФ. Вся информация на сайте может содержать неточности, орфографические и иные ошибки,
+          она не является полной, окончательно и исчерпывающей</p>
+        <p>Разработкой макета занимался <a href="https://t.me/DanilYama">Бабенко Данил | Что-то на IT’шном</a></p>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

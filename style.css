@@ -1,0 +1,978 @@
+* {
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+
+  box-sizing: border-box;
+  text-decoration: none;
+
+  transition: all 0.2s ease-in;
+}
+
+@font-face {
+  src: url(assets/fonts/Formular-Black.woff2);
+  font-style: normal;
+  font-family: "Formular";
+}
+
+@font-face {
+  src: url(assets/fonts/Formular-Bold.woff2);
+  font-style: normal;
+  font-family: "Formular";
+}
+
+@font-face {
+  src: url(assets/fonts/Formular-Light.woff2);
+  font-style: normal;
+  font-family: "Formular";
+}
+
+@font-face {
+  src: url(assets/fonts/Formular.woff2);
+  font-style: normal;
+  font-family: "Formular";
+}
+
+:root {
+  --purple: #8b5cf6;
+  --gray: #111827;
+  --white: #f9fafb;
+  --light-gray: #e5e7eb;
+
+  --radius-16px: 16px;
+  --radius: 4px;
+  --padding-header: 24px 192px;
+  --padding-192-48: 48px 192px;
+}
+
+body {
+  font-family: Formular, sans-serif;
+}
+
+.container {
+  max-width: 1920px;
+  min-height: 100dvh;
+  width: 100%;
+  background-color: var(--light-gray);
+
+  margin: 0px auto;
+
+
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+}
+
+
+.header {
+  grid-area: header;
+  padding: 24px 192px;
+
+
+}
+
+.main {
+  padding: 48px 192px;
+  grid-area: main;
+
+  row-gap: 72px;
+
+  display: grid;
+  grid-template-areas:
+    "Hero-section"
+    "benefits"
+    "Garanty"
+    "reviews"
+    "Contact-form";
+}
+
+.Hero-section {
+  grid-area: Hero-section;
+}
+
+.benefits {
+  grid-area: benefits;
+}
+
+.Garanty {
+  grid-area: Garanty;
+}
+
+.reviews {
+  grid-area: reviews;
+}
+
+.Contact-form {
+  grid-area: Contact-form;
+}
+
+.footer {
+  grid-area: footer;
+  padding: 48px 192px;
+}
+
+.header {
+  background-color: var(--white);
+}
+
+.d-flex {
+  display: flex;
+}
+
+.f-column {
+  flex-direction: column;
+}
+
+.c-aling {
+  align-items: center;
+}
+
+.column-gap-24px {
+  column-gap: 24px;
+}
+
+.row-gap-24px {
+  row-gap: 24px;
+}
+
+.row-gap-24px {
+  column-gap: 24px;
+}
+
+.f-shrink {
+  flex-shrink: 0;
+}
+
+.f-grow-1 {
+  flex-grow: 1;
+}
+
+.w-flex {
+  flex-wrap: wrap;
+}
+
+.d-none {
+  display: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--gray);
+}
+
+a {
+  color: var(--gray);
+}
+
+a:hover {
+  color: var(--purple);
+}
+
+/* <<<<---------------FONTS----------------->> */
+.lg-bold {
+  font-family: Formular;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0%;
+
+}
+
+.xl-light {
+  font-weight: 300;
+  font-style: Light;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  vertical-align: bottom;
+}
+
+.xs-light {
+  font-family: Formular;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.xl3-black {
+  font-weight: 900;
+  font-style: Black;
+  font-size: 30px;
+  line-height: 36px;
+  letter-spacing: 0%;
+  vertical-align: bottom;
+}
+
+.base-regular {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  vertical-align: bottom;
+}
+
+.base-bold {
+  font-family: Formular;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+
+  color: var(--gray);
+}
+
+.xl4-black {
+  font-family: Formular;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 36px;
+  line-height: 40px;
+  letter-spacing: 0%;
+}
+
+.xl-regular {
+  font-family: Formular;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+
+.xs-regular {
+  font-family: Formular;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0%;
+
+}
+
+/* <<<<---------------FONTS----------------->> */
+
+/* ,-------------BUTTON-------------> */
+button {
+  padding: 10px 28px;
+  border: none;
+  background-color: var(--purple);
+  border-radius: var(--radius);
+
+  font-family: Formular;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+
+  color: var(--white);
+
+  white-space: nowrap;
+}
+
+.image {
+  width: 100%;
+  max-height: 350px;
+}
+
+/* ,-------------BUTTON-------------> */
+
+/* <---------------------HEADER-STARTS HERE-----------------------> */
+.header {
+  display: grid;
+  grid-template-areas: "top" "middle";
+  row-gap: 24px;
+
+}
+
+.Logo>.Site-name {
+  font-family: Formular;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.Logo {
+  grid-area: logo;
+}
+
+.header_top {
+  display: flex;
+  justify-content: space-between;
+
+  grid-area: top;
+}
+
+.header-info {
+  display: grid;
+  grid-template-areas: "price contact";
+  column-gap: 24px;
+}
+
+.prices {
+  grid-area: price;
+  text-align: right;
+
+  position: relative;
+}
+
+.contacts {
+  text-align: right;
+  grid-area: contact;
+}
+
+.prices::before {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 2px;
+
+  background-color: var(--purple);
+  right: -12px;
+}
+
+.header-bottom {
+  grid-area: middle;
+  justify-content: space-between;
+}
+
+.prices-bottom {
+  column-gap: 4px;
+  justify-content: center;
+}
+
+.prices-bottom>p {
+  flex-basis: 223px;
+  text-align: center;
+}
+
+/* ///////////////-----------------BURGER MENU//////////////////////// */
+.burger-menu-label {
+  position: relative;
+
+  width: 24px;
+  height: 16px;
+
+  display: none;
+}
+
+.burger-menu {
+  display: none;
+}
+
+[burger-menu-part] {
+  position: absolute;
+
+  width: 24px;
+  height: 4px;
+  border-radius: var(--radius-16px);
+
+  background-color: var(--purple);
+}
+
+[burger-menu-part="1"] {
+  top: 0;
+  right: 0;
+}
+
+[burger-menu-part="2"] {
+  bottom: 6px;
+  right: 0;
+}
+
+[burger-menu-part="3"] {
+  bottom: 0;
+  right: 0;
+}
+
+/* /BURGER MENU// */
+/* HEADER-ENDS HERE */
+
+/* <HERE SECTION Start> */
+
+.Hero-section {
+  width: 100%;
+  gap: 24px;
+  justify-content: space-between;
+}
+
+.Hero-left,
+.Hero-right {
+  flex-basis: 756px;
+  flex-grow: 1;
+}
+
+.Hero-right {
+  padding: 24px 130px;
+  background-color: var(--white);
+  border-radius: var(--radius-16px);
+  row-gap: 28px;
+}
+
+
+.delivery-calculator_info {
+  text-align: center;
+  max-width: 358px;
+  row-gap: 16px;
+}
+
+.Hero-right .delivery-calculator_inputs>input:not(:nth-child(1)) {
+  flex-basis: 236px;
+  flex-grow: 1;
+
+  padding: 12px;
+  border: 2px solid var(--gray);
+  border-radius: 4px;
+}
+
+.Hero-right .delivery-calculator_inputs>input:nth-child(1) {
+  flex-shrink: 1;
+  flex-grow: 1;
+  flex-basis: 496px;
+  padding: 12px;
+  border: 2px solid var(--gray);
+  border-radius: 4px;
+}
+
+.Hero-right>button {
+  width: 100%;
+}
+
+
+.Hero-left {
+  gap: 16px;
+}
+
+.heri-left_info {
+  row-gap: 12px;
+}
+
+.heri-left_image>img {
+  border-radius: var(--radius-16px);
+}
+
+.heri-left_image,
+.heri-left_info {
+  flex-basis: 505px;
+  flex-grow: 1;
+}
+
+/* <HERE SECTION END> */
+
+/* <CARD-BENEFITS-GRID Start> */
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(372px, 1fr));
+  align-items: center;
+  width: 100%;
+  justify-items: center;
+}
+
+.benefits-grid_card {
+  display: flex;
+  min-width: 372px;
+  max-width: 500px;
+
+  align-items: center;
+  column-gap: 12px;
+}
+
+.benefits-grid_card_info {
+  display: flex;
+  flex-direction: column;
+}
+
+.benefits-grid_card_info>h2 {
+  font-family: Formular;
+  font-weight: 900;
+  font-style: Black;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.benefits-grid_card_info>p {
+  font-family: Formular;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  max-width: 300px;
+}
+
+/* <CARD-BENEFITS-GRID END> */
+
+/* <GARANTY Start> */
+
+.Guranty_info {
+  row-gap: 12px;
+  align-items: center;
+  text-align: center;
+}
+
+.Guranty_info>p {
+  max-width: 756px;
+}
+
+.Garanty_grid_card {
+  width: 366px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.Garanty_grid {
+  display: grid;
+  width: 100%;
+  justify-items: center;
+  grid-template-columns: repeat(auto-fill, minmax(366px, 1fr));
+}
+
+.Garanty>button {
+  margin-top: 36px;
+}
+
+/* <GARANTY END> */
+
+/* <REVIEWS Start> */
+.reviews {
+  row-gap: 32px;
+  align-items: center;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carusel {
+  max-width: 1276px;
+  width: 100%;
+  height: 350px;
+
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+
+  anchor-name: --carusel;
+  scroll-snap-type: x mandatory;
+}
+
+.carusel::-webkit-scrollbar {
+  display: none;
+}
+
+.carusel::scroll-button(left):disabled,
+.carusel::scroll-button(right):disabled {
+  opacity: 0.4;
+}
+
+.carusel::scroll-button(right),
+.carusel::scroll-button(left) {
+  border-radius: 50%;
+  border: none;
+  width: 60px;
+  height: 60px;
+  position: fixed;
+
+  position-anchor: --carusel;
+}
+
+.carusel::scroll-button(right) {
+  content: "";
+  background-image: url(assets/icons/Vector-right.svg);
+  position-area: right center;
+  transform: translateX(47px);
+}
+
+.carusel::scroll-button(left) {
+  content: "";
+  background-image: url(assets/icons/Vector-left.svg);
+  position-area: left center;
+  transform: translateX(-47px);
+}
+
+.carusel_card {
+  scroll-snap-align: start;
+
+  justify-content: space-between;
+
+  padding: 32px 43px;
+  row-gap: 30px;
+
+  position: relative;
+
+  background-color: var(--white);
+  border-radius: var(--radius-16px);
+
+  text-align: left;
+
+  flex-basis: 626px;
+  flex-shrink: 0;
+  height: 100%;
+}
+
+.carusel_card::after {
+  content: "";
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  right: 18px;
+  bottom: 40px;
+
+  background-image: url(assets/icons/“.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position-x: center;
+}
+
+.carusel_card p:nth-child(1) {
+  font-family: Formular;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0%;
+}
+
+.carusel_card p:nth-child(2) {
+  font-family: Formular;
+  font-weight: 300;
+  font-style: Light;
+  font-size: 24px;
+  line-height: 32px;
+
+  color: #6b7280;
+}
+
+/* <REVIEWS End> */
+
+/* <CONTACT FORM Start> */
+.Contact-form {
+  background-color: var(--white);
+  padding: 64px 0px;
+
+  border-radius: var(--radius-16px);
+}
+
+.Contact-form>h2 {
+  margin-bottom: 32px;
+}
+
+.Contact-form_qustion-form {
+  width: 100%;
+  max-width: 497px;
+}
+
+.Contact-form_qustion-form>input {
+  flex-basis: 236px;
+  flex-grow: 1;
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 2px solid var(--gray);
+
+  font-family: Formular;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+
+}
+
+.Contact-form_qustion-form textarea {
+  flex-grow: 1;
+  width: 497px;
+  height: 150px;
+
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 2px solid var(--gray);
+
+  font-family: Formular;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+/* <CONTACT FORM END> */
+/* <FOOTER Start> */
+.footer {
+  background-color: var(--gray);
+}
+
+.footer-nav_hidden {
+  align-self: center;
+  display: none;
+}
+
+.footer_our-rights>.Logo>h1 {
+  color: var(--white);
+}
+
+.footer_our-rights {
+  row-gap: 8px;
+}
+
+.footer_our-rights>p {
+  color: var(--light-gray);
+}
+
+
+.footer-list-item>a {
+  color: var(--light-gray);
+}
+
+.footer_top {
+  display: grid;
+  justify-content: space-between;
+  grid-template-areas: "footer-logo  footer-nav contacts-footer";
+}
+
+
+.footer-logo {
+  grid-area: footer-logo;
+}
+
+.footer-nav {
+  grid-area: footer-nav;
+}
+
+.contacts-footer {
+  grid-area: contacts-footer;
+  text-align: right;
+}
+
+.footer_top>.contacts>h2 {
+  color: var(--light-gray);
+}
+
+.footer_top>.contacts>p {
+  color: var(--light-gray);
+}
+
+.footer_bottom {
+  justify-content: space-between;
+
+}
+
+.footer_bottom>p:nth-child(1) {
+  color: #4B5563;
+
+}
+
+.footer_bottom>p:nth-child(2) {
+  color: #6B7280;
+
+}
+
+.footer_bottom>p:nth-child(2)>a {
+  color: #6B7280;
+}
+
+.footer_bottom>p:nth-child(2)>a:hover {
+  color: var(--purple);
+}
+
+/* <FOOTER END> */
+
+@media screen and (max-width:1536px) {
+
+  .main,
+  .header {
+    padding: 48px 255px;
+  }
+
+  .main {
+    row-gap: 40px;
+  }
+
+  .Hero-right {
+    padding: 24px 210px;
+  }
+
+  .carusel {
+    height: 276px;
+    max-width: 816px;
+  }
+
+  .carusel_card {
+    padding: 16px;
+    flex-basis: 396px;
+
+  }
+
+  .carusel_card p:nth-child(1) {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .carusel_card p:nth-child(2) {
+    font-size: 16px;
+  }
+
+  .carusel_card::after {
+    bottom: -6px;
+  }
+
+  .carusel::scroll-button(right) {
+    transform: translateX(35px);
+  }
+
+  .carusel::scroll-button(left) {
+    transform: translateX(-35px);
+  }
+
+  .Garanty_grid_card>h2 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+@media screen and (max-width:1460px) {
+  .prices {
+    display: none;
+  }
+
+  .prices-bottom {
+    display: flex;
+  }
+
+  .footer-nav {
+    display: none;
+  }
+
+  .footer-nav_hidden {
+    display: block;
+  }
+
+  .footer_bottom {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .header-bottom {
+    padding: 12px 0px;
+
+    border-top: solid 2px var(--purple);
+    border-bottom: solid 2px var(--purple);
+  }
+}
+
+@media screen and (max-width: 1224px) {
+  .header {
+    padding: 24px 128px;
+  }
+
+  .main {
+    padding: 24px 128px;
+
+  }
+
+  .footer {
+    padding: 40px 128px;
+  }
+
+  .Hero-right {
+    padding: 24px 100px;
+  }
+
+  .carusel {
+    max-width: 570px;
+  }
+
+  .carusel_card {
+    flex-basis: 570px;
+    padding: 32px 15px;
+  }
+
+  .carusel_card::after {
+    bottom: -8px;
+    right: 16px;
+  }
+
+  .Contact-form {
+    padding: 64px 135px;
+  }
+
+  .carusel::scroll-button(right) {
+    transform: translateX(32px) translateY(-35px);
+  }
+
+  .carusel::scroll-button(left) {
+    transform: translateX(-32px) translateY(-35px);
+  }
+
+}
+
+@media screen and (max-width: 1024px) {
+  .header {
+    padding: 8px 60px;
+  }
+
+  .main {
+    padding: 40px 60px;
+  }
+
+  .Hero-right {
+    padding: 23px 35px;
+  }
+}
+
+@media screen and (max-width: 888px) {
+
+
+  .contacts {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    column-gap: 16px;
+  }
+
+  .contacts>.russian-call {
+    display: none;
+  }
+
+  .carusel_card {
+    flex-basis: 442px;
+    padding: 32px 15px;
+  }
+
+  .carusel {
+    max-width: 442px;
+  }
+
+  .Contact-form {
+    padding: 64px 71px;
+  }
+
+  .footer_top {
+
+    grid-template-areas: "contacts-footer" "footer-logo";
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2 auto);
+    justify-items: center;
+  }
+
+  .footer_our-rights {
+    align-items: center;
+  }
+
+  .burger-menu-label {
+    display: block;
+  }
+
+  .header-bottom,
+  .prices-bottom {
+    display: none;
+  }
+
+}
